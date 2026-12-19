@@ -42,9 +42,6 @@ The Service Provider or its third-party service providers may transfer personal 
 
 Data protection laws in other countries may differ from those in your jurisdiction. Where required by law, the Service Provider will apply appropriate safeguards and obtain any consent required for the transfer.
 
-Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:
-
-*   [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
 
 The Service Provider may disclose User Provided and Automatically Collected Information:
 
