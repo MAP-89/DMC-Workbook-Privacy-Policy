@@ -28,6 +28,16 @@ The Service Provider may use the information you provide to send important infor
 
 For a better experience while using the Application, the Service Provider may require you to provide certain personally identifiable information, including but not limited to Name, Email Address, Precise Location, Sensitive Info (Religious or Philosophical Beliefs), Other User Content, User ID, Other Usage Data, Diagnostics - Crash Data, . The information the Service Provider requests will be retained and used as described in this privacy policy.
 
+**Sharing Within Your Organization**
+
+If you join an organization in the Application, some of what you enter is visible to other people in it:
+
+*   Leaders of your team and Directors of your organization can see your Fishing Log and Training Log entries, including contacts' names, notes, locations and responses.
+*   The season map shows a dot for each Fishing Log contact that has a location and belongs to a team. Active Participants, Trainers and Leaders can see the dots from every team in your organization that shares their team's season. Directors can see contacts from every season.
+*   Each dot shows the exact location saved for the contact, which may be a home address, and a color for how the contact responded to the gospel. The dot does not show the contact's name, your name or any notes.
+*   People in other organizations cannot see your logs or dots. If you become Inactive, you no longer see other people's dots, but dots from your contacts stay on the map.
+*   A dot is removed when you delete the contact, clear its location, leave the organization or delete your account. To keep a contact off the season map, leave the location blank.
+
 **Third Party Access**
 
 Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
@@ -86,7 +96,7 @@ The Service Provider may update this Privacy Policy from time to time. The Servi
 
 Previous versions of this Privacy Policy will be maintained and made available upon request by contacting the Service Provider at DMCAdministrator@gmail.com.
 
-This privacy policy is effective as of 2026-05-31
+This privacy policy is effective as of 2026-12-28
 
 **Your Consent**
 
