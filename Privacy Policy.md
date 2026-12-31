@@ -26,7 +26,7 @@ If you are a California resident, you have the right to know what personal infor
 
 The Service Provider may use the information you provide to send important information, required notices, and, where permitted by law, marketing communications.
 
-For a better experience while using the Application, the Service Provider may require you to provide certain personally identifiable information, including but not limited to Name, Email Address, Precise Location, Sensitive Info (Religious or Philosophical Beliefs), Other User Content, User ID, Other Usage Data, Diagnostics - Crash Data, . The information the Service Provider requests will be retained and used as described in this privacy policy.
+For a better experience while using the Application, the Service Provider may require you to provide certain personally identifiable information, including but not limited to Name, Email Address, Precise Location, Sensitive Info (Religious or Philosophical Beliefs), Other User Content, User ID, Device ID and Other Usage Data. The information the Service Provider requests will be retained and used as described in this privacy policy.
 
 **Sharing Within Your Organization**
 
@@ -37,6 +37,35 @@ If you join an organization in the Application, some of what you enter is visibl
 *   Each dot shows the exact location saved for the contact, which may be a home address, and a color for how the contact responded to the gospel. The dot does not show the contact's name, your name or any notes.
 *   People in other organizations cannot see your logs or dots. If you become Inactive, you no longer see other people's dots, but dots from your contacts stay on the map.
 *   A dot is removed when you delete the contact, clear its location, leave the organization or delete your account. To keep a contact off the season map, leave the location blank.
+
+**Joining a Team**
+
+Leaders and Directors can invite people to a team with a link, a QR code or a team code.
+
+*   Anyone who has a team's code can see the team's name, its organization's name and when the team starts before choosing to join. Codes expire after 14 days, and a Leader or Director can reset them at any time.
+*   When you join with a code, the Application records which team you joined and when. Leaders and Directors can see that you joined by code.
+*   If a Director removes you from a team or organization, or denies your request to join, the Application records that decision so a code cannot undo it.
+*   If you join a team in a different organization, your Fishing Log and Training Log entries are no longer shared with your previous organization. Your entries stay in your account.
+
+**Your Team Roster**
+
+Everyone on a team can see a roster of their team's active Leaders, Trainers and Active Participants. The roster shows each person's first name, last name and role only. It does not show email addresses or anything else from your profile.
+
+**Notifications**
+
+If you are a Leader and allow notifications, the Application can tell you when someone joins your team. The notification shows the new member's name and the team's name.
+
+To send notifications, the Service Provider stores an identifier for your device, provided by Firebase, together with your account. This identifier is used only to send these notifications. It is removed when you sign out, delete your account or turn off New Team Members in Settings. You can also turn off notifications for the Application in your device's Settings.
+
+**Camera**
+
+The Application uses your camera only when you choose to scan a team's QR code, and only with your permission. The code is read on your device. No photos or video are saved or sent anywhere.
+
+**Organization Requests**
+
+If you ask to start a new organization, the Application collects the organization's name and address, and the name and email address of its DMC contact, along with your name and email address. The Service Provider uses this information to review the request and may contact you about it. The request and its outcome are kept so the Service Provider can recognize repeat requests.
+
+If your request is approved and you are already in another organization, you can create a new Director account or transfer your current account to the new organization. If you transfer, your Fishing Log and Training Log entries are no longer shared with your previous organization. Your entries stay in your account.
 
 **Third Party Access**
 
@@ -96,7 +125,7 @@ The Service Provider may update this Privacy Policy from time to time. The Servi
 
 Previous versions of this Privacy Policy will be maintained and made available upon request by contacting the Service Provider at DMCAdministrator@gmail.com.
 
-This privacy policy is effective as of 2026-12-28
+This privacy policy is effective as of 2026-12-31
 
 **Your Consent**
 
